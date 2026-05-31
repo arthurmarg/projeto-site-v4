@@ -1,0 +1,346 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@200;300;400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+@font-face {
+    font-family: "Montanha e Natureza";
+    src: url('fontes/Mountain\ and\ Nature.ttf') format(truetype);
+}
+@font-face {
+    font-family: "Nexa";
+    src: url('fontes/Nexa-Heavy.ttf') format(truetype);
+}
+@font-face {
+    font-family: "Coolvetic";
+    src: url('fontes/Coolvetica\ Rg.otf') format(opentype);
+}
+@font-face {
+    font-family: "Tropical Avenue";
+    src: url('fontes/Tropical\ Avenue\ Personal\ Use\ Only.ttf') format(truetype);
+}
+@font-face {
+    font-family: "Qurova";
+    src: url('fontes/QurovaDEMO-Regular.otf') format(opentype);
+}
+/* variaveis */
+:root {
+    --cor1: #7BCA51;
+    --cor2: #9ABF86;
+    --cor3: #718C62;
+    --cor4: white;
+    --cor5: #27401A;
+    --cor6: #aef7ff;
+    --cor7: #f23105;
+    --fonte1: "Montanha e Natureza";
+    --fonte2: "Nexa";
+    --fonte3: "Coolvetic";
+    --fonte3-1: "Momo Trust Display";
+    --fonte4: "Tropical Avenue";
+    --fonte5: "Nunito";
+    --fonte6: "Qurova"
+}
+/*      css aurudo    */
+body {
+    margin: 0px;
+    background-color: #0F1115;
+    color: white;
+}
+h1 {
+    font-family: var(--fonte4);
+    font-weight: normal;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.219);
+}
+h2, p{
+    margin: 0;
+}
+.menu {
+    display: flex;
+    justify-content: space-between;
+    background-color: #27401a0b;
+    padding-bottom: 0.75em;
+    padding-top: 0.75em;
+    backdrop-filter: blur(3px); 
+    position: absolute;
+    width: 100%;
+}
+.menu > .nav-links {
+    display: flex;
+    width: 400px;
+    justify-content: center;
+}
+.menu a {
+    text-decoration: none;
+    font-family: var(--fonte2);
+    color: var(--cor4);
+    font-size: 1.25em;
+    text-indent: 20px;
+    text-transform: uppercase;
+    transition: 0.5s;
+}
+.menu a:hover {
+    color: var(--cor7);
+    transition: 0.5s;
+    font-size: 1.30em;
+    animation-duration: 0.75s;
+}
+.cabecalho {
+    background-image: url('imagens/japao.jpg'); 
+    background-size: cover;       
+    background-position: center;  
+    background-attachment: fixed;
+    height: 100vh;            
+    margin-bottom: 5em;  
+}
+header {
+    position: relative;
+}
+.texto-cima-imagem {
+    position: absolute;
+    left: 50%;
+    top: 25%;
+    transform: translate(-50%, -50%);
+    font-size: 2.5vw;
+    text-align: center;
+    width: 75vw;
+}
+.divisao-div-01 {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 4em;
+}
+.imagem-lado-lista {
+    display: flex;
+    align-items: center;
+}
+.imgmoca {
+    height: 450px;
+    border-radius: 20px;
+    box-shadow: 3px 3px 1px rgba(168, 19, 19, 0.288);
+}
+.textos-part1 {
+    text-align: justify;
+    width: 600px;
+}
+.titulo-part1 {
+    font-family: var(--fonte2);
+    line-height: 1em;
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+.paragrafo-titulo-p1 {
+    font-family: var(--fonte5);
+    font-size: 1.125em;
+    text-align: justify;
+    margin-bottom: 25px;
+    color: rgba(255, 255, 255, 0.871);
+    line-height: 1.35em;
+    font-weight: 600;
+}
+span {
+    color: rgb(255, 87, 87);
+}
+hr {
+   border-color: rgba(255, 255, 255, 0.592);
+   opacity: 40%;
+}
+ul {
+    columns: 2;
+    list-style-type: none;
+    padding-left: 0px;
+    padding-bottom: 5px;
+}
+ul > li {
+    display: flex;
+    font-family: var(--fonte2);
+    align-items: center;
+    transition: 0.5s;
+}
+a {
+    text-decoration: none;
+    color: white;
+    margin-left: 3px;
+    transition: 0.5s;
+}
+ul > li> a:hover, ul > li:hover {
+     color: rgb(255, 140, 82);
+    transition: 0.75s;
+}
+.listaimg {
+    height: 1.5em;
+}
+.cards6 {
+    height: 150vh;
+    background-color: #4a1414;
+}
+.start-text-cards {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 200px;
+    margin-top: 3em;
+}
+.paragrafo-cards > p{
+    font-family: var(--fonte2);
+    font-size: 2.5em;
+    margin-top: 1em;
+}
+.p-cards {
+    width: 60vw;
+}
+.p-cards > p{
+    font-family: var(--fonte5);
+    font-size: 1.3em;
+    text-align: center;
+    margin-bottom: 25px;
+    color: rgba(255, 255, 255, 0.871);
+    line-height: 1.35em;
+    font-weight: 600;
+}
+.blocos-2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 2em 4em 0px 4em;
+}
+.bloco {
+    width: 27.5vw;
+    border-radius: 10px;
+    height: 45vh;
+    background-size: cover;
+    margin-bottom: 3em;
+    box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.478);
+    transition: 0.5s;
+}
+.bloco:hover {
+    box-shadow: 2px 3px 5px rgba(171, 2, 2, 0.219);
+    transition: 0.5s;
+    width: 30vw;
+    height: 47.5vh;
+}
+.bloco .maintext {
+    font-family: var(--fonte2);
+    text-align: center;
+    font-size: 1.75em;
+    margin-top: 10px;
+}
+.bloco .asidetext {
+    text-align: center;
+    margin: 5px 2px 0px 2px;
+    font-size: 1.25em;
+    font-family: var(--fonte5);
+     line-height: 1.35em;
+    font-weight: 800;
+}
+.bloco1 {
+    background-image:  linear-gradient(to right, rgba(0, 0, 0, 0.496), transparent), url('imagens/templomtfoda.jpg');
+}
+.bloco2 {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.496), transparent), url('imagens/muieolhandoporai.jpg');
+}
+.bloco3 {
+    background-image:linear-gradient(to right, rgba(0, 0, 0, 0.496), transparent), url('imagens/sushigostoso.jpg');
+}
+.bloco4 {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.496), transparent),url('imagens/tecnologia.jpg');
+}
+.bloco5 {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.496), transparent),url('imagens/animesss.jpg');
+}
+.bloco6 {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.496), transparent),url('imagens/curioso.jpg');
+}
+.conteudos {
+    font-family: var(--fonte2);
+    line-height: 1em;
+    font-size: 2.75em;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.textinconteudo {
+     font-family: var(--fonte5);
+    font-size: 1.125em;
+    text-align: justify;
+    margin-bottom: 25px;
+    color: rgb(255, 255, 255);
+    line-height: 1.35em;
+    font-weight: 600;
+    text-align: center;
+    margin-left: 25vw;
+    margin-right: 25vw;
+    margin-bottom: 2em;
+}
+.divide-cards6 {
+    display: flex;
+}
+section {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.621), transparent), url('imagens/yumeemduvida.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 90vh;
+}
+.why-yume-height-text {
+    display: flex;
+    align-items: center;
+    height: 90vh;
+    width: 45%;
+    margin-left: 5.5em;
+}
+.text-why > .titulo-why {
+    font-family: var(--fonte2);
+    font-size: 3em;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 1px black;
+    margin-bottom: 0.1em;
+}
+.text-why > .basic-why {
+    font-family: var(--fonte5);
+    font-size: 1.25em;
+    text-align: justify;
+    margin-bottom: 0.8em;
+    color: rgb(255, 255, 255);
+    line-height: 1.05em;
+    font-weight: 700;
+    text-shadow: 0px 1px 1px black;
+}
+.botaocontato > button {
+    width: 300px;
+    height: 3em;
+    font-family: var(--fonte2);
+    font-size: 1em;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+.botaocontato > button:hover {
+    width: 100%;
+    background-color: #4a1414;
+    color: white;
+    transition: 0.5s;
+}
+.help-yume {
+    height: 100vh;
+    background-color: #27401a0b;
+}
+.help-yume-height {
+     display: flex;
+    align-items: center;
+    height: 90vh;
+    width: 45%;
+    margin-left: 5.5em;
+}
+.text-help-yume > .consulta {
+      font-family: var(--fonte2);
+    font-size: 3em;
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 1px 1px black;
+    margin-bottom: 0.1em;
+}
+.text-help-yume > .basic-consulta {
+     font-family: var(--fonte5);
+    font-size: 1.25em;
+    text-align: justify;
+    margin-bottom: 0.8em;
+    color: rgb(255, 255, 255);
+    line-height: 1.05em;
+    font-weight: 700;
+    text-shadow: 0px 1px 1px black;
+}
