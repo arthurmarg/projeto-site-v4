@@ -316,15 +316,19 @@ section {
     color: white;
     transition: 0.5s;
 }
+.divisao-div-02 {
+    display: flex;
+    margin-bottom: 4em;
+}
 .help-yume {
     height: 100vh;
-    background-color: #27401a0b;
+    
 }
 .help-yume-height {
      display: flex;
     align-items: center;
     height: 90vh;
-    width: 45%;
+    width: 80%;
     margin-left: 5.5em;
 }
 .text-help-yume > .consulta {
@@ -338,9 +342,33 @@ section {
      font-family: var(--fonte5);
     font-size: 1.25em;
     text-align: justify;
-    margin-bottom: 0.8em;
+    margin-bottom: 1.25em;
     color: rgb(255, 255, 255);
     line-height: 1.05em;
     font-weight: 700;
     text-shadow: 0px 1px 1px black;
+}
+.botaohelp > button {
+     width: 300px;
+    height: 3em;
+    font-family: var(--fonte2);
+    font-size: 1.1em;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+.botaohelp > button:hover {
+    width: 70%;
+    height: 10vh;
+    background-color: #a10f0f;
+    color: white;
+    transition: 0.5s;
+}
+.kimono > img {
+    height: 450px;
+    border-radius: 15px;
+}
+.kimono {
+    display: flex;
+    align-items: center;
+    margin-right: 4em;
 }
